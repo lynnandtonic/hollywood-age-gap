@@ -1,0 +1,10 @@
+{
+	"name": "Anna",
+	"year": 2019,
+	"director": "Luc Besson",
+	"relationships": [
+		["Luke Evans", "Sasha Luss"],
+		["Cillian Murphy", "Sasha Luss"],
+		["Lera Abova", "Sasha Luss"]
+	]
+}
