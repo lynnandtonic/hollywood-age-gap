@@ -1,0 +1,9 @@
+{
+    "name": "Paris, Texas",
+    "year": 1984,
+    "director": "Wim Wenders",
+    "relationships": [
+        ["Harry Dean Stanton", "Nastassja Kinski"],
+        ["Dean Stockwell", "Aurore Clément"]
+    ]
+}
